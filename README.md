@@ -52,7 +52,13 @@ IDX-Exchange-Data-Analyst/
 │
 ├── README.md
 │
-├── week7
+├── IDX_Exchange_DA.ipynb
+├── IDX_Weeks4_5_Data_Cleaning.ipynb
+├── mortgage_rate_enrichment.py
+├── week2_3_deliverable.py
+├── week6_feature_engineering.py
+├── weeks4_5_data_cleaning.py
+├── weeks7_outlier_detection.py
 ```
 
 ## Project Period
